@@ -43,9 +43,9 @@ window.addEventListener('appinstalled', (evt) => {
 // অ্যাপের তালিকা
 const apps = [
   {
-    name: "Car Wash App Admin",
-    url: "https://zunaidhosse.github.io/carwash-app/admin/",
-    icon: "📠"
+    name: "smart-school-attendance",
+    url: "https://zunaidhosse.github.io/smart-school-attendance/",
+    icon: "🏫🧑‍🏫🎒📚"
   },
   {
     name: "somity-manager",
